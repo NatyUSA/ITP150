@@ -157,3 +157,61 @@ st.caption(
     "The analysis excludes unspecified commodities (HS 999999). "
     "Images are AI-generated illustrations."
 )
+
+st.header("Top 5 Export Destinations by Product · 2025")
+st.write("Explore the main destinations for each of Colombia’s five leading export products in the full 2025 ranking.")
+st.caption("This section uses the full-year Top 5, independent of the Chapter 27 filter above.")
+
+destinations_file = project_folder / "destinations_2025.json"
+if destinations_file.is_file():
+    with destinations_file.open(encoding="utf-8") as file:
+        destination_data = json.load(file)
+
+    products_by_label = {}
+    for product in destination_data["products"]:
+        label = f"{product['description']} ({product['code']})"
+        products_by_label[label] = product
+
+    selected_label = st.selectbox("Select an export product", list(products_by_label))
+    selected_product = products_by_label[selected_label]
+    world_value = selected_product["world_value_usd"]
+
+    destination_rows = []
+    for rank, destination in enumerate(selected_product["destinations"], start=1):
+        value = destination["export_value_usd"]
+        destination_rows.append({
+            "Rank": rank,
+            "Destination": destination["partner"],
+            "Export value (USD)": value,
+            "Share of world total (%)": 100 * value / world_value,
+        })
+
+    destination_axis = "Share of world total (%)" if unit == "Share (%)" else unit
+    destination_chart = px.bar(
+        destination_rows,
+        x=destination_axis,
+        y="Destination",
+        orientation="h",
+        hover_data={"Export value (USD)": ":$,.2f", "Share of world total (%)": ":.2f"},
+    )
+    destination_chart.update_traces(marker_color="#087969")
+    destination_chart.update_yaxes(title=None, autorange="reversed")
+    destination_chart.update_xaxes(ticksuffix="%" if unit == "Share (%)" else "", tickprefix="$" if unit != "Share (%)" else "")
+    st.plotly_chart(destination_chart)
+
+    destination_table = []
+    for row in destination_rows:
+        destination_table.append({
+            "Rank": row["Rank"],
+            "Destination": row["Destination"],
+            "Export value (USD)": f"${row['Export value (USD)']:,.2f}",
+            "Share of world total": f"{row['Share of world total (%)']:.2f}%",
+        })
+    st.table(destination_table)
+    st.caption(
+        f"World export value for this product: ${world_value:,.2f}. "
+        "The ranking includes reported countries and territories. The World total and non-geographic entries are excluded from the ranking."
+    )
+    st.markdown(f"[Source: UN Comtrade destination data]({destination_data['source_url']})")
+else:
+    st.info("Place destinations_2025.json next to app.py to display the destination rankings.")
