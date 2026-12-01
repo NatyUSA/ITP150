@@ -1,0 +1,165 @@
+{
+  "source_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=170&period=2025&flowCode=X&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500&includeDesc=true&cmdCode=270900%2C090111%2C710812%2C270112%2C271019",
+  "products": [
+    {
+      "code": "270900",
+      "description": "Crude petroleum",
+      "world_value_usd": 9930919822.17,
+      "destinations": [
+        {
+          "partner": "USA",
+          "partner_iso": "USA",
+          "export_value_usd": 3811025649.77
+        },
+        {
+          "partner": "Panama",
+          "partner_iso": "PAN",
+          "export_value_usd": 3241398530.09
+        },
+        {
+          "partner": "India",
+          "partner_iso": "IND",
+          "export_value_usd": 1367770696.08
+        },
+        {
+          "partner": "China",
+          "partner_iso": "CHN",
+          "export_value_usd": 528758971.61
+        },
+        {
+          "partner": "Nigeria",
+          "partner_iso": "NGA",
+          "export_value_usd": 433977896.89
+        }
+      ]
+    },
+    {
+      "code": "090111",
+      "description": "Unroasted, non-decaffeinated coffee",
+      "world_value_usd": 5788222063.28,
+      "destinations": [
+        {
+          "partner": "USA",
+          "partner_iso": "USA",
+          "export_value_usd": 2261577944.23
+        },
+        {
+          "partner": "Belgium",
+          "partner_iso": "BEL",
+          "export_value_usd": 469293814.81
+        },
+        {
+          "partner": "Canada",
+          "partner_iso": "CAN",
+          "export_value_usd": 458246971.94
+        },
+        {
+          "partner": "Germany",
+          "partner_iso": "DEU",
+          "export_value_usd": 448943605.99
+        },
+        {
+          "partner": "Japan",
+          "partner_iso": "JPN",
+          "export_value_usd": 295602186.63
+        }
+      ]
+    },
+    {
+      "code": "710812",
+      "description": "Non-monetary gold in other unwrought forms",
+      "world_value_usd": 4604408997.17,
+      "destinations": [
+        {
+          "partner": "USA",
+          "partner_iso": "USA",
+          "export_value_usd": 1441673577.54
+        },
+        {
+          "partner": "Canada",
+          "partner_iso": "CAN",
+          "export_value_usd": 781061925.62
+        },
+        {
+          "partner": "United Arab Emirates",
+          "partner_iso": "ARE",
+          "export_value_usd": 759062450.79
+        },
+        {
+          "partner": "India",
+          "partner_iso": "IND",
+          "export_value_usd": 398222424.3
+        },
+        {
+          "partner": "Italy",
+          "partner_iso": "ITA",
+          "export_value_usd": 378660408.32
+        }
+      ]
+    },
+    {
+      "code": "270112",
+      "description": "Bituminous coal",
+      "world_value_usd": 4095021339.25,
+      "destinations": [
+        {
+          "partner": "Nigeria",
+          "partner_iso": "NGA",
+          "export_value_usd": 486650264.48
+        },
+        {
+          "partner": "Kenya",
+          "partner_iso": "KEN",
+          "export_value_usd": 477696755.27
+        },
+        {
+          "partner": "Brazil",
+          "partner_iso": "BRA",
+          "export_value_usd": 358032270.43
+        },
+        {
+          "partner": "Chile",
+          "partner_iso": "CHL",
+          "export_value_usd": 357433947.76
+        },
+        {
+          "partner": "Türkiye",
+          "partner_iso": "TUR",
+          "export_value_usd": 294945971.03
+        }
+      ]
+    },
+    {
+      "code": "271019",
+      "description": "Other petroleum oils",
+      "world_value_usd": 2261508936.11,
+      "destinations": [
+        {
+          "partner": "USA",
+          "partner_iso": "USA",
+          "export_value_usd": 1038703715.77
+        },
+        {
+          "partner": "Norfolk Isds",
+          "partner_iso": "NFK",
+          "export_value_usd": 210249137.53
+        },
+        {
+          "partner": "Spain",
+          "partner_iso": "ESP",
+          "export_value_usd": 161142428.28
+        },
+        {
+          "partner": "Nigeria",
+          "partner_iso": "NGA",
+          "export_value_usd": 101973843.1
+        },
+        {
+          "partner": "Bahamas",
+          "partner_iso": "BHS",
+          "export_value_usd": 63110004.08
+        }
+      ]
+    }
+  ]
+}
